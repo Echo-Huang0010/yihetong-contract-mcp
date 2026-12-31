@@ -211,6 +211,13 @@ node scripts/sync-from-release.mjs --zip /path/to/yihetong-contract.zip
 - **开放智能平台**：[https://smart.yi-types.com/](https://smart.yi-types.com/)（商业授权、正式签署服务、应用密钥与接口文档）
 - **一合通开源私有化主仓**：[GitHub（Echo-Huang0010/yihetong-contract）](https://github.com/Echo-Huang0010/yihetong-contract) · [Gitee（yi-lian-shu-ju/Contract.Pro）](https://gitee.com/yi-lian-shu-ju/Contract.Pro)
 
+## 目录收录与在线检查
+
+- **Official MCP Registry**：[`com.yi-types.esign/yihetong-contract`](https://registry.modelcontextprotocol.io/v0.1/servers/com.yi-types.esign%2Fyihetong-contract/versions/latest)（`v2.2.2`）
+- **Glama MCP 目录**：可通过 [Glama MCP Connector 页面](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract) 浏览工具定义与健康状态，或在安装前通过 [MCP Inspector](https://glama.ai/mcp/inspector) 在线查看协议能力。
+
+[![Yihetong Electronic Contract MCP connector](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract/badges/score.svg)](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract)
+
 ## 授权说明
 
 插件自身的使用权限以购买、交付或部署时适用的一合通授权文件为准；第三方开源依赖（`@modelcontextprotocol/server`、`zod`、`yaml` 等）均遵循各自原始 MIT / ISC / BSD-3-Clause 许可证，详见 [`LICENSES.md`](LICENSES.md)。

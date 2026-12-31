@@ -157,6 +157,13 @@ If `YHT_CONTRACT_MODE=private` is set without a valid HTTPS domain or profile, t
 
 This repository does not fork runtime logic from the core release. All runtime scripts, manifests, and skills are synced deterministically from the official `yihetong-contract.zip` deliverable via [`scripts/sync-from-release.mjs`](scripts/sync-from-release.mjs) and verified against [`UPSTREAM_SYNC.json`](UPSTREAM_SYNC.json).
 
+## Registry & Online Inspection
+
+- **Official MCP Registry**: [`com.yi-types.esign/yihetong-contract`](https://registry.modelcontextprotocol.io/v0.1/servers/com.yi-types.esign%2Fyihetong-contract/versions/latest) (`v2.2.2`)
+- **Glama MCP Listing**: Visit our [Glama MCP Connector page](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract) to browse the server's tools, check endpoint health and quality score, or test the endpoint online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
+[![Yihetong Electronic Contract MCP connector](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract/badges/score.svg)](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract)
+
 ## Related Links & Licensing
 
 - **Product Website**: [https://yihetong.yi-types.com/](https://yihetong.yi-types.com/)
