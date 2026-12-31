@@ -1,0 +1,17 @@
+{
+  "auth": {
+    "authorizationServerMetadata": "https://esign.yi-types.com/.well-known/oauth-authorization-server",
+    "mode": "oauth2",
+    "pkce": "S256",
+    "protectedResourceMetadata": "https://esign.yi-types.com/.well-known/oauth-protected-resource"
+  },
+  "gatewayTransport": "streamable-http",
+  "mcpBaseline": "yht-mcp-baseline/v1",
+  "mcpServers": {
+    "yihetong-contract": {
+      "transport": "streamable-http",
+      "type": "http",
+      "url": "https://esign.yi-types.com/mcp"
+    }
+  }
+}

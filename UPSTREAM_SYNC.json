@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "yht-mcp-repo-sync/v1",
+  "pluginVersion": "2.2.2",
+  "mcpBaseline": "yht-mcp-baseline/v1",
+  "upstreamReleaseZip": {
+    "filename": "yihetong-contract.zip",
+    "bytes": 2169776,
+    "sha256": "86fb56f7695c1ba07866d9f4ca7b0b5b5f6079523a64981f263c180a5606c782",
+    "officialDownloadUrl": "https://yeeco.oss-cn-chengdu.aliyuncs.com/open-source/contract-pro/releases/2.1.0/yihetong-contract.zip"
+  },
+  "runtimeDependencies": {
+    "@modelcontextprotocol/server": "2.0.0",
+    "yaml": "2.9.0",
+    "zod": "4.5.4"
+  },
+  "syncedFileCount": 34,
+  "syncedFiles": [
+    {
+      "path": ".agents/skills/yihetong-contract-review/SKILL.md",
+      "sha256": "96d25b055161eaf87b11fa43b5f635edd608fe27848814b1bf7223b80263eef3"
+    },
+    {
+      "path": ".agents/skills/yihetong-contract/SKILL.md",
+      "sha256": "ad7f39e94d57d30447ead8c254e826311f57c11bcad76c9b729cfdc94145ad8f"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "48697d1a4e4318e445f1f9614fd31a6c9bf8a77cc89b0c760a27f96bb39abc28"
+    },
+    {
+      "path": ".codebuddy-plugin/plugin.json",
+      "sha256": "8c0fed27ac4a39a60794b26c0c04d8f565f7585e85e18f4a251c64fa5959a860"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "629e1f0865c517e1f3fecf285d51216ee8fe47f21990bbed08f71c9544a26a8f"
+    },
+    {
+      "path": ".mcp.json",
+      "sha256": "c7c4a113128565d915b98bdf26f079311436e5d4a6282bae0dc1d964d378d46a"
+    },
+    {
+      "path": ".zcode-plugin/plugin.json",
+      "sha256": "c768d5de3b8cb1098292ab69d09582d833e55777b88bccef0c4296459bb21955"
+    },
+    {
+      "path": "bin/yht.cmd",
+      "sha256": "ec932d8fd2739402e78ee8524659d9a4f050067950217902aea0f9192c75b8b2"
+    },
+    {
+      "path": "bin/yhtctl.cmd",
+      "sha256": "c0ee321e6cc2834eb723207613cc1ee9f7b60054e71e94357e8d6bc6e6c40ece"
+    },
+    {
+      "path": "LICENSES.md",
+      "sha256": "f6f3e61485234773c103343e269c1ae3e65f9112fc96e7ecea89bb7066fb2a29"
+    },
+    {
+      "path": "remote-mcp.example.json",
+      "sha256": "908b00e6fe7ba5cabc071c303d7627ceb69629a726a5787790f535d5af24584d"
+    },
+    {
+      "path": "runtime/bin/yht.mjs",
+      "sha256": "9effd8a9a082d4c3628f3e3b86d7951248db537b2b6983b83ffc84d33653fb7e"
+    },
+    {
+      "path": "runtime/bin/yhtctl.mjs",
+      "sha256": "9effd8a9a082d4c3628f3e3b86d7951248db537b2b6983b83ffc84d33653fb7e"
+    },
+    {
+      "path": "runtime/lib/ai-gateway-client.mjs",
+      "sha256": "c5e42224feaa26405ec76c0ee50778cff0fc16c595d8b8c8b19c13b499db81bd"
+    },
+    {
+      "path": "runtime/lib/common.mjs",
+      "sha256": "5aaa4f72490b871f19ea12e8f7df711ce435f9ec111c6e2881735c856803dac9"
+    },
+    {
+      "path": "runtime/lib/contract-cli.mjs",
+      "sha256": "f6234896bf068095dc330c6123792cb7ab9d0b0167e8578161ae2237efa887ba"
+    },
+    {
+      "path": "runtime/lib/contract-client.mjs",
+      "sha256": "6e40d3adcc6607cd171e3bc385face850dbce5c0882b8a851aad1b8f3d461c7c"
+    },
+    {
+      "path": "runtime/lib/contract-connection-profile.mjs",
+      "sha256": "e67914b06c0d0240549409b6e0c80bc98d61517f019129dc4d6cdb8b09bb748f"
+    },
+    {
+      "path": "runtime/lib/contract-version.mjs",
+      "sha256": "1b820797ddfaa2b8c098c557d4fa4f769222d4eb45b372a554a9cd216feaef25"
+    },
+    {
+      "path": "runtime/lib/mcp-baseline.mjs",
+      "sha256": "1f23f06758886ee5b8a25d3c86704ffa99cd0d0901208d4033d8f1670d820187"
+    },
+    {
+      "path": "runtime/mcp/server.mjs",
+      "sha256": "045bb8f1fde418bf79907d375aaf9c7eb2c5c3b515863f9cabd9eb7977552690"
+    },
+    {
+      "path": "runtime/mcp/stdio-bridge.mjs",
+      "sha256": "571da674f46d53f950a42d54956b33a705556d3faa535404fe00c0877499d849"
+    },
+    {
+      "path": "runtime/package.json",
+      "sha256": "028101fa4a8035cc524022bcba3e629a394e8a6d88ba51f51cd3258ce79013c5"
+    },
+    {
+      "path": "skills/yihetong-contract-review/agents/openai.yaml",
+      "sha256": "63c30b7800bf3945f47bde7d1e0c425dae8321b4fb3004a8bf19b1b3de96bff6"
+    },
+    {
+      "path": "skills/yihetong-contract-review/references/legal-sources.md",
+      "sha256": "ac98aa9330445e0d83c8d901fe19666a7d1976234e45db02bddd6abb0237b14a"
+    },
+    {
+      "path": "skills/yihetong-contract-review/references/review-framework.md",
+      "sha256": "2c5473e0f6b47cd19406c7021b976850c90db5f2d8ef3e216eee1d692149bdd4"
+    },
+    {
+      "path": "skills/yihetong-contract-review/SKILL.md",
+      "sha256": "96d25b055161eaf87b11fa43b5f635edd608fe27848814b1bf7223b80263eef3"
+    },
+    {
+      "path": "skills/yihetong-contract/agents/openai.yaml",
+      "sha256": "fdb2979caaa792795225e63570ff2b65ae78968712ee92499d0d4dcbfd438eab"
+    },
+    {
+      "path": "skills/yihetong-contract/references/connection-profile.example.json",
+      "sha256": "f372982362ca19e2bc00d5aaadb14c2b97b795f3daf28f0a74416c174ebeffea"
+    },
+    {
+      "path": "skills/yihetong-contract/references/host-setup.md",
+      "sha256": "daaeb47f18012270d77b0da4e524d9f7a7e6e8215d721529a7bb7728c7bca0d2"
+    },
+    {
+      "path": "skills/yihetong-contract/references/workflow.md",
+      "sha256": "d8c922b79f35b9ed0f87c22b29c6173862d77ad488c86888b82c0b1a261a0241"
+    },
+    {
+      "path": "skills/yihetong-contract/SKILL.md",
+      "sha256": "ad7f39e94d57d30447ead8c254e826311f57c11bcad76c9b729cfdc94145ad8f"
+    },
+    {
+      "path": "SUPPORT_MATRIX.md",
+      "sha256": "9d19101df863f54e38707096f236de61fee4a8e11b6e09bfb43ed89f1edffe3a"
+    },
+    {
+      "path": "WORKBUDDY_UAT.md",
+      "sha256": "2c686ec20251e480da8e4a614e250dd2c4580e3005ec30a526fda1731931c3cd"
+    }
+  ]
+}

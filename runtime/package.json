@@ -1,0 +1,14 @@
+{
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "name": "@yihetong/contract-runtime",
+  "private": true,
+  "type": "module",
+  "version": "2.2.2",
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.0.0",
+    "yaml": "2.9.0",
+    "zod": "4.5.4"
+  }
+}

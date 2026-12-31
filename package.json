@@ -1,0 +1,15 @@
+{
+  "name": "yihetong-contract-mcp",
+  "version": "2.2.2",
+  "private": true,
+  "description": "Official AI Electronic Contract MCP Server & Multi-Host Agent Plugin for Yihetong / Contract.Pro (yht-mcp-baseline/v1)",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-from-release.mjs",
+    "verify": "node scripts/sync-from-release.mjs --check",
+    "setup:runtime": "npm --prefix runtime install"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

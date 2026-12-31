@@ -1,0 +1,30 @@
+{
+  "author": {
+    "name": "Yihetong"
+  },
+  "defaultEnabled": true,
+  "description": "AI-managed ordinary-user electronic contract workflow for Yihetong (yht-mcp-baseline/v1).",
+  "homepage": "https://esign.yi-types.com",
+  "keywords": [
+    "yihetong",
+    "contract",
+    "esign",
+    "mcp",
+    "skill"
+  ],
+  "mcpServers": {
+    "yihetong-contract": {
+      "args": [
+        "${CODEBUDDY_PLUGIN_ROOT}/runtime/mcp/server.mjs"
+      ],
+      "command": "node",
+      "env": {
+        "YHT_CONTRACT_DATA_DIR": "${CODEBUDDY_PLUGIN_DATA}",
+        "YHT_CONTRACT_MODE": "official"
+      }
+    }
+  },
+  "name": "yihetong-contract",
+  "skills": "./skills/",
+  "version": "2.2.2"
+}

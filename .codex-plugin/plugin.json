@@ -1,0 +1,36 @@
+{
+  "author": {
+    "name": "Yihetong"
+  },
+  "description": "AI-managed ordinary-user electronic contract workflow for Yihetong (yht-mcp-baseline/v1).",
+  "homepage": "https://esign.yi-types.com",
+  "interface": {
+    "brandColor": "#1677FF",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "帮我用一合通发起一份合同",
+      "查看我的合同状态",
+      "下载已完成的合同"
+    ],
+    "developerName": "Yihetong",
+    "displayName": "一合通电子合同",
+    "longDescription": "基于 yht-mcp-baseline/v1 统一网关基线，AI 自动检查连接、授权、主体、三闸门与合同状态；人只完成 OAuth/网页绑定、审阅正文、托管页确认发起并本人签署。",
+    "shortDescription": "让 AI 办理普通用户电子合同流程",
+    "websiteURL": "https://esign.yi-types.com"
+  },
+  "keywords": [
+    "yihetong",
+    "contract",
+    "esign",
+    "mcp",
+    "skill"
+  ],
+  "mcpServers": "./.mcp.json",
+  "name": "yihetong-contract",
+  "skills": "./skills/",
+  "version": "2.2.2"
+}

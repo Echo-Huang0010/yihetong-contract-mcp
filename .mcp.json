@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "yihetong-contract": {
+      "args": [
+        "${PLUGIN_ROOT}/runtime/mcp/server.mjs"
+      ],
+      "command": "node",
+      "env": {
+        "YHT_CONTRACT_DATA_DIR": "${PLUGIN_DATA}",
+        "YHT_CONTRACT_MODE": "official"
+      }
+    }
+  }
+}
