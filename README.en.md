@@ -160,9 +160,10 @@ This repository does not fork runtime logic from the core release. All runtime s
 ## Registry & Online Inspection
 
 - **Official MCP Registry**: [`com.yi-types.esign/yihetong-contract`](https://registry.modelcontextprotocol.io/v0.1/servers/com.yi-types.esign%2Fyihetong-contract/versions/latest) (`v2.2.2`)
-- **Glama MCP Listing**: Visit our [Glama MCP Connector page](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract) to browse the server's tools, check endpoint health and quality score, or test the endpoint online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+- **Glama MCP Listing**: Visit our [Glama MCP Connector](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract) or [Glama MCP Server listing](https://glama.ai/mcp/servers/Echo-Huang0010/yihetong-contract-mcp) to browse the server's tools, check endpoint health and quality score, or test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 [![Yihetong Electronic Contract MCP connector](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract/badges/score.svg)](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract)
+[![Echo-Huang0010/yihetong-contract-mcp MCP server](https://glama.ai/mcp/servers/Echo-Huang0010/yihetong-contract-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Echo-Huang0010/yihetong-contract-mcp)
 
 ## Related Links & Licensing
 

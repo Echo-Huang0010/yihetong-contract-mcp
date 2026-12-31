@@ -214,9 +214,10 @@ node scripts/sync-from-release.mjs --zip /path/to/yihetong-contract.zip
 ## 目录收录与在线检查
 
 - **Official MCP Registry**：[`com.yi-types.esign/yihetong-contract`](https://registry.modelcontextprotocol.io/v0.1/servers/com.yi-types.esign%2Fyihetong-contract/versions/latest)（`v2.2.2`）
-- **Glama MCP 目录**：可通过 [Glama MCP Connector 页面](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract) 浏览工具定义与健康状态，或在安装前通过 [MCP Inspector](https://glama.ai/mcp/inspector) 在线查看协议能力。
+- **Glama MCP 目录**：可通过 [Glama MCP Connector](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract) 或 [Glama MCP Server 页面](https://glama.ai/mcp/servers/Echo-Huang0010/yihetong-contract-mcp) 浏览工具定义与质量评分，也可在安装前通过 [MCP Inspector](https://glama.ai/mcp/inspector) 在线查看协议能力。
 
 [![Yihetong Electronic Contract MCP connector](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract/badges/score.svg)](https://glama.ai/mcp/connectors/com.yi-types.esign/yihetong-contract)
+[![Echo-Huang0010/yihetong-contract-mcp MCP server](https://glama.ai/mcp/servers/Echo-Huang0010/yihetong-contract-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Echo-Huang0010/yihetong-contract-mcp)
 
 ## 授权说明
 
