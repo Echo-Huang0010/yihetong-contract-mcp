@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.yi-types.esign/yihetong-contract",
+  "title": "Yihetong Electronic Contract MCP",
+  "description": "Controlled e-signature and contract workflow MCP with OAuth 2.1, review, and human signing gates.",
+  "version": "2.2.2",
+  "websiteUrl": "https://yihetong.yi-types.com/",
+  "repository": {
+    "url": "https://github.com/Echo-Huang0010/yihetong-contract-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://esign.yi-types.com/mcp"
+    }
+  ]
+}
