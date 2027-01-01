@@ -17,9 +17,9 @@
   <a href="SUPPORT_MATRIX.md">支持矩阵</a>
 </p>
 
-> `yihetong-contract-mcp` 是一合通（Contract.Pro）面向外部 AI 宿主与企业智能体的官方插件仓库，遵循统一业务基线 `yht-mcp-baseline/v1`（当前插件版本 `2.2.2`）。
+> `yihetong-contract-mcp` 是**一合通 / Contract.Pro（原开源项目 Mini-Contract）**面向外部 AI 宿主与企业智能体的官方插件仓库，遵循统一业务基线 `yht-mcp-baseline/v1`（当前插件版本 `2.2.2`，Official MCP Registry ID：`com.yi-types.esign/yihetong-contract`）。
 >
-> 仓库源码与一合通正式发行包 `yihetong-contract.zip` 保持单源同步（见 [`UPSTREAM_SYNC.json`](UPSTREAM_SYNC.json)），同时支持连接**官方电子合同入口**与**企业私有化部署实例**。
+> 仓库源码与一合通正式发行包 `yihetong-contract.zip` 保持单源同步（见 [`UPSTREAM_SYNC.json`](UPSTREAM_SYNC.json)），同时支持连接**官方电子合同远程入口（`https://esign.yi-types.com/mcp`）**与**企业私有化部署实例**。
 
 ---
 

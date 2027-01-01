@@ -17,9 +17,9 @@
   <a href="SUPPORT_MATRIX.md">Support Matrix</a>
 </p>
 
-> Official external AI plugin & MCP bridge for **Yihetong / Contract.Pro** implementing the unified `yht-mcp-baseline/v1` specification (plugin version `2.2.2`).
+> Official external AI plugin & MCP Server for **Yihetong / Contract.Pro (formerly Mini-Contract)** implementing the unified `yht-mcp-baseline/v1` specification (plugin version `2.2.2`, Official MCP Registry ID: `com.yi-types.esign/yihetong-contract`).
 >
-> Works out of the box with **Claude Code**, **OpenAI Codex**, **Cursor**, **WorkBuddy / CodeBuddy**, **ZCode**, **Pi**, **Dify**, **Coze**, and enterprise S2S agents — supporting both the **official hosted gateway** and **self-hosted private Contract.Pro deployments**.
+> Works out of the box with **Claude Code**, **OpenAI Codex**, **Cursor**, **WorkBuddy / CodeBuddy**, **ZCode**, **Pi**, **Dify**, **Coze**, and enterprise S2S agents — supporting both the **official remote MCP gateway (`https://esign.yi-types.com/mcp`)** and **self-hosted private Contract.Pro deployments**.
 
 ---
 
