@@ -4,6 +4,9 @@
 
 <h1 align="center">yihetong-contract-mcp（一合通 AI 电子合同插件）</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-echo-huang0010-yihetong-contract-mcp-054cfbe4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-echo-huang0010-yihetong-contract-mcp-054cfbe4)
+
+
 <p align="center">
   <strong>让 Claude Code、Codex、Cursor、WorkBuddy、Dify / Coze 与企业智能体安全办理真实电子合同</strong>
 </p>

@@ -4,6 +4,9 @@
 
 <h1 align="center">yihetong-contract-mcp</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-echo-huang0010-yihetong-contract-mcp-054cfbe4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-echo-huang0010-yihetong-contract-mcp-054cfbe4)
+
+
 <p align="center">
   <strong>Controlled AI Electronic Contract MCP Server &amp; Multi-Host Agent Plugin for Yihetong / Contract.Pro</strong>
 </p>
